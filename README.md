@@ -4,9 +4,9 @@
 
 [TimeVault](https://timevault.hmsw.f5.si/) — 課金が尽きたらデータが消える、クラウドファンディング型ファイル保管
 
-[Echoes in the Tide（波打ち際の小瓶）](https://echoes_in_the_tide.hmsw.f5.si/) — メッセージを海に流し、誰かの小瓶を拾う放置型ゲーム（[遊び方ガイド](https://mtsukasa.blogspot.com/2025/05/guide-echoes-in-the-tide.html) / [企画書](https://mtsukasa.blogspot.com/2025/05/proposal-echoes-in-the-tide.html)）
+[Echoes in the Tide（波打ち際の小瓶）](https://echoes_in_the_tide.hmsw.f5.si/) — メッセージを海に流し、誰かの小瓶を拾う放置型ゲーム（[遊び方ガイド](https://blog.hmsw.f5.si/2025/05/guide-echoes-in-the-tide.html) / [企画書](https://blog.hmsw.f5.si/2025/05/proposal-echoes-in-the-tide.html)）
 
-[chromnisskey](https://github.com/makitsukasa/chromnisskey) — 検索バーから misskey に投稿できる Chrome 拡張（[紹介記事](https://mtsukasa.blogspot.com/2025/05/chromnisskey.html)）
+[chromnisskey](https://github.com/makitsukasa/chromnisskey) — 検索バーから misskey に投稿できる Chrome 拡張（[紹介記事](https://blog.hmsw.f5.si/2025/05/chromnisskey.html)）
 
 ### 研究ノート
 
@@ -16,11 +16,11 @@
 
 ### 自作キーボード
 
-[plumb48 Kailh Choc V2 (2020/9)](https://mtsukasa.blogspot.com/2025/04/blog-post_395.html)
+[plumb48 Kailh Choc V2 (2020/9)](https://blog.hmsw.f5.si/2025/04/blog-post_395.html)
 
-[CityScape48 Kailh Choc V2 (2020/12)](https://mtsukasa.blogspot.com/2025/04/blog-post_99.html)
+[CityScape48 Kailh Choc V2 (2020/12)](https://blog.hmsw.f5.si/2025/04/blog-post_99.html)
 
-[CityScape48 TTC low profile (2021/6)](https://mtsukasa.blogspot.com/2025/04/blog-post_35.html)
+[CityScape48 TTC low profile (2021/6)](https://blog.hmsw.f5.si/2025/04/blog-post_35.html)
 
 ### 自作ゲーム
 
